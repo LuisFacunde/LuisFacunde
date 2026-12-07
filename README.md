@@ -13,7 +13,7 @@
 <a href = "mailto:contato@luisfacunde19@gmail.com"><imagem carregando="preguiçoso" fonte="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logotipo=gmail&logoColor=branco" alto="_em branco"></a>
 </dividir>
 
-<!-- ## Estatísticas
+## Estatísticas
 
 <dividir alinhar="centro">
 <a href="https://github.com/LuisFacunde">
@@ -22,6 +22,7 @@
 </um>
 </dividir>
 
+<!--
 **LuisFacunde/LuisFacunde** é um repositório ✨ _special_ ✨ porque seu `README.md` (este arquivo) aparece no seu perfil do GitHub.
 
 Aqui estão algumas ideias para você comer:
